@@ -12,9 +12,7 @@ const GreetingTitle = () => {
         } else {
             document.title = `${greeting}, ${name}`;
         }
-    },
-
-    [name, greeting]);
+    }, [name, greeting]);
 
 
     return (
