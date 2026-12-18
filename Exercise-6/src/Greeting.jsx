@@ -13,8 +13,6 @@ const GreetingTitle = () => {
             document.title = `${greeting}, ${name}`;
         }
     }, [name, greeting]);
-
-
     return (
         <div>
             <h1>Enter Your Name</h1>
